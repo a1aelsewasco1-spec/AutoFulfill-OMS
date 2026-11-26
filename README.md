@@ -137,8 +137,8 @@ python -m shipper.cli prepare --warehouse goodcang --order <单号> --sku <SKU> 
 - ✅ **交付标准**：源码交付 / 私有部署 / 零敏感数据外传 / 跑通真实订单闭环验收。
 
 > 📩 **定制咨询联系方式**（欢迎注明：目标平台 + 目标海外仓名称 + 日均单量）：
-> - **微信 / WeChat**：`[替换为你的微信号]`
-> - **邮箱 / Email**：`[替换为你的联系邮箱]`
+> - **微信 / WeChat**：`15957695948`
+> - **邮箱 / Email**：`a1aelsewasco1@gmail.com`
 > - **GitHub Issues**：直接在本仓库提交 [Customization Request](../../issues/new)
 
 ---

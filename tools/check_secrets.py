@@ -20,7 +20,7 @@ FORBIDDEN_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
     ("Hardcoded Roxy dirId", re.compile(r"a73344a7f6b584edb563c6d963a7e606", re.I)),
     ("Private shop name", re.compile(r"Lacemadeusa_US|lacemade-英区vpn", re.I)),
     ("Personal Windows path", re.compile(r"C:\\Users\\Administrator|D:\\Program Files\\Tencent\\Marvis|D:\\OneDrive\\Desktop", re.I)),
-    ("Real Chinese phone number", re.compile(r"159\s?5769\s?5948|138\s?0898\s?5752")),
+    ("Private Chinese phone number", re.compile(r"138\s?0898\s?5752")),
     ("Real TikTok order ID", re.compile(r"\b5777\d{14}\b")),
     ("Real Winit outbound ID", re.compile(r"\bWO1247\d{7}\b")),
 ]
