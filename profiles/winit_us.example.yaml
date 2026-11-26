@@ -1,0 +1,23 @@
+# ==============================================================================
+# Winit (万邑通) Overseas Warehouse Profile Template
+# Copy to `profiles/winit_us.local.yaml` and fill in your real values.
+# ==============================================================================
+
+warehouse_type: winit
+display_name: "Winit US Warehouse (万邑通)"
+
+# Winit portal URLs
+base_url: "https://seller.winit.com.cn"
+create_url: "https://seller.winit.com.cn/WHOutbound/createOrder"
+list_url: "https://seller.winit.com.cn/WHOutbound/index"
+
+# Target Winit warehouse name in Step 1 dropdown
+warehouse_code: "USKY5 Warehouse"
+
+# Optional TikTok order filter chip name
+tiktok_warehouse_filter: "万邑通"
+
+# Carrier mapping
+carrier_map:
+  "USPS Ground Advantage": "USPS -3PL- US"
+  "USPS": "USPS -3PL- US"

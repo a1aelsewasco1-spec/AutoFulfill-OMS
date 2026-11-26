@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Local secrets & private profiles (NEVER commit)
+.env
+.env.*
+!.env.example
+profiles/*.local.yaml
+profiles/*.local.yml
+profiles/*.local.json
+
+# Runtime state, orders, shipping labels & screenshots (contains PII!)
+state/
+logs/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+orders_*.csv
+orders_*.json
+!profiles/orders.example.csv
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

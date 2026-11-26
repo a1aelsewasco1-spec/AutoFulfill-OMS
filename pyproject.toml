@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autofulfill-oms"
+version = "1.0.0"
+description = "Cross-border overseas warehouse auto-fulfillment engine (TikTok Shop -> Winit / XLWMS / Any Custom WMS)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.45.0",
+    "PyMuPDF>=1.24.0",
+    "Pillow>=10.0.0",
+    "pyzbar>=0.1.9",
+    "requests>=2.31.0",
+    "PyYAML>=6.0.1",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+autofulfill = "shipper.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shipper*", "tools*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

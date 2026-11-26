@@ -1,0 +1,27 @@
+# ==============================================================================
+# US West Overseas Warehouse (XLWMS / 领星 OMS) Profile Template
+# Copy to `profiles/xlwms_us_west.local.yaml` and fill in your real values.
+# ==============================================================================
+
+warehouse_type: xlwms
+display_name: "US West Warehouse (XLWMS)"
+
+# Warehouse portal URLs
+base_url: "https://oms.xlwms.com"
+create_url: "https://oms.xlwms.com/warehouse/packet/create"
+list_url: "https://oms.xlwms.com/warehouse/packet"
+
+# Fixed business fields in OMS
+warehouse_code: "YOUR_WAREHOUSE_CODE"
+logistics_channel: "上传物流面单 (Upload_Shipping_Label)"
+platform: "TikTok"
+shop: "YOUR_SHOP_NAME"
+country: "United States of America (USA)"
+
+# Strict carrier mapping (unknown services stop for human confirmation)
+carrier_map:
+  "USPS Ground Advantage": "USPS"
+
+# Policy toggles
+declare_mode: "oms_default"   # oms_default | order_paid
+split_house_number: false
